@@ -1,0 +1,52 @@
+.calendar {
+  width: 280px;
+  font-family: Arial, sans-serif;
+  user-select: none;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.header button {
+  background: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.weekdays,
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+}
+
+.days span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  padding: 2px;
+  cursor: pointer;
+}
+
+.days span.disabled {
+  color: #ccc;
+  cursor: default;
+}
+
+.selected {
+  background-color: #4caf50;
+  color: white;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  margin: 2px auto;
+}
